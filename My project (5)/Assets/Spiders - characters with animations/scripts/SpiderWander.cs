@@ -26,7 +26,7 @@ public class SpiderWander : MonoBehaviour
     void Update()
     {
         
-        transform.Translate(Vector3.back * speed * Time.deltaTime);
+        transform.Translate(Vector3.back * speed * Time.deltaTime, Space.World);
 
         
         if (Vector3.Distance(startPosition, transform.position) >= resetDistance)
