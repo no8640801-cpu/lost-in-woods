@@ -11,7 +11,7 @@ public class triggerStart : MonoBehaviour
 
     private void Update()
     {
-        if (isPlayerInRange && Input.GetKeyDown(KeyCode.F))
+        if (isPlayerInRange && Input.GetKeyDown(KeyCode.B))
         {
             if (ConversationManager.Instance != null && !ConversationManager.Instance.IsConversationActive)
             {
