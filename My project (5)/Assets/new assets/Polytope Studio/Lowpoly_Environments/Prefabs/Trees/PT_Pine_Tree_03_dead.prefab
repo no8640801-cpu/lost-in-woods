@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 1268050992877243359}
   - component: {fileID: 6323926895507881134}
   - component: {fileID: 1571445369325342332}
+  - component: {fileID: 5992719223351831148}
   m_Layer: 0
   m_Name: PT_Pine_Tree_03_dead
   m_TagString: Untagged
@@ -86,6 +87,20 @@ CapsuleCollider:
   m_Height: 7.228549
   m_Direction: 1
   m_Center: {x: 0, y: 3.1142745, z: 0}
+--- !u!114 &5992719223351831148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1932841404346126693}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50db54d6933afd14cac790fd17d46764, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  damageAmount: 25
+  pushBackDistance: 1.2
 --- !u!1 &3362487869812425040
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,34 +1,30 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 public class MudSlipZone : MonoBehaviour
 {
-    
-    public float mudSpeedMultiplier = 0.6f;
+    [Range(0.2f, 1f)]
+    public float mudSpeedMultiplier = 1f;
 
-   
-    public float slipInertia = 0.7f;
+    [Range(0f, 1f)]
+    public float slipInertia = 0.65f;
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
+        Slide player = other.GetComponentInParent<Slide>();
+        if (player != null)
         {
-            PlayerMovement movement = other.GetComponent<PlayerMovement>();
-            if (movement != null)
-            {
-                movement.EnterMud(mudSpeedMultiplier, slipInertia);
-            }
+            player.EnterMud(mudSpeedMultiplier, slipInertia);
+            Debug.Log("دخل الطين");
         }
     }
 
     private void OnTriggerExit(Collider other)
     {
-        if (other.CompareTag("Player"))
+        Slide player = other.GetComponentInParent<Slide>();
+        if (player != null)
         {
-            PlayerMovement movement = other.GetComponent<PlayerMovement>();
-            if (movement != null)
-            {
-                movement.ExitMud();
-            }
+            player.ExitMud();
+       
         }
     }
 }

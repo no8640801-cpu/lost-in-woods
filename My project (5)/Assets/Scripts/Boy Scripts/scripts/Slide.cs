@@ -1,6 +1,4 @@
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+﻿using UnityEngine;
 
 public class Slide : MonoBehaviour
 {
@@ -10,7 +8,7 @@ public class Slide : MonoBehaviour
 
     [Header("Movement")]
     public float speed = 8f;
-    public float rotationSpeed = 100f;
+    public float rotationSpeed = 120f;
     public float jumpForce = 10f;
     public float gravityModifier;
     public bool isOnGround = true;
@@ -35,6 +33,8 @@ public class Slide : MonoBehaviour
     {
         animator = GetComponent<Animator>();
         rb = GetComponent<Rigidbody>();
+        rb.interpolation = RigidbodyInterpolation.Interpolate;
+
         if (gravityModifier != 0f)
         {
             Physics.gravity *= gravityModifier;
@@ -61,11 +61,11 @@ public class Slide : MonoBehaviour
     void Update()
     {
         bool dead = healthScript != null && healthScript.isDead;
-        horizontalInput = dead ? 0f : Input.GetAxisRaw("Horizontal");
+        horizontalInput = dead ? 0f : Input.GetAxis("Horizontal");
         verticalInput = dead ? 0f : Input.GetAxisRaw("Vertical");
         if (dead) StopSlide();
-        transform.Rotate(0f, horizontalInput * rotationSpeed * Time.deltaTime, 0f);
 
+        // المشي يشتغل بس وإنتي ضاغطة
         if (animator != null)
         {
             bool isMoving = Mathf.Abs(horizontalInput) > 0.01f || Mathf.Abs(verticalInput) > 0.01f;
@@ -82,8 +82,11 @@ public class Slide : MonoBehaviour
 
     void FixedUpdate()
     {
-        transform.Rotate(0f, horizontalInput * rotationSpeed * Time.fixedDeltaTime, 0f);
+        // اللف
+        Quaternion turn = Quaternion.Euler(0f, horizontalInput * rotationSpeed * Time.fixedDeltaTime, 0f);
+        rb.MoveRotation(rb.rotation * turn);
 
+        // الحركة والزحلقة
         float moveSpeed = isInMud ? speed * mudSpeedMultiplier : speed;
 
         if (Mathf.Abs(verticalInput) > 0.01f)
@@ -101,7 +104,7 @@ public class Slide : MonoBehaviour
             currentVelocity = 0f;
         }
 
-        Vector3 move = transform.forward * currentVelocity;
+        Vector3 move = rb.rotation * Vector3.forward * currentVelocity;
         rb.velocity = new Vector3(move.x, rb.velocity.y, move.z);
     }
 
