@@ -10,6 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 4052485905831964581}
   - component: {fileID: 9108334380843702484}
+  - component: {fileID: 2287827487221525731}
+  - component: {fileID: 3946668264762417981}
   m_Layer: 0
   m_Name: PT_Generic_Shrub_01_dead
   m_TagString: Untagged
@@ -62,6 +64,42 @@ LODGroup:
     renderers:
     - renderer: {fileID: 2861943329907626996}
   m_Enabled: 1
+--- !u!64 &2287827487221525731
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3708295212793361695}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 0}
+--- !u!114 &3946668264762417981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3708295212793361695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50db54d6933afd14cac790fd17d46764, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  damageAmount: 25
+  pushBackDistance: 1.2
 --- !u!1 &4470119638630189145
 GameObject:
   m_ObjectHideFlags: 0
