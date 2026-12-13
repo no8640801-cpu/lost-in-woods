@@ -9,7 +9,7 @@ public class Mushroom : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            GameManager.Instance.CollectMushroom(isPoisonous);
+            //GameManager.Instance.CollectMushroom(isPoisonous);
 
             Destroy(gameObject);
         }
