@@ -1,27 +1,58 @@
 using UnityEngine;
+using TMPro;
+using DialogueEditor;
 
 public class DialogueManager : MonoBehaviour
 {
-    public GameObject missionPanel;
-    public GameObject bookMessagePanel;
-    public GameObject nextMissionPanel;
-    public GameObject hudPanel;
+    [Header("Gameplay")]
+    public GameObject fireObject;        // FireOrb
+    public GameObject healthBarCanvas;   // HealthBarCanvas
+    public GameObject timerCanvas;       // sticks canvas
+    public TMP_Text timerText;           // TimerText
+    public float timeRemaining = 120f;
 
-    public void ShowNextMission()
+    bool timerRunning;
+
+    void Start()
     {
-        missionPanel.SetActive(false);
-        bookMessagePanel.SetActive(false);
-        nextMissionPanel.SetActive(true);
+        if (fireObject != null) fireObject.SetActive(false);
+        SetCanvasVisible(healthBarCanvas, false);
+        SetCanvasVisible(timerCanvas, false);
     }
 
-    
-    public void StartMission2()
+    // اربطيها بالـ Event بتاع آخر نود في المحادثة
+    public void StartGameplay()
     {
-        nextMissionPanel.SetActive(false); 
+        Debug.Log("StartGameplay اشتغلت");
 
-        if (hudPanel != null) 
+        if (fireObject != null) fireObject.SetActive(true);
+        SetCanvasVisible(healthBarCanvas, true);
+        SetCanvasVisible(timerCanvas, true);
+
+        timerRunning = true;
+    }
+
+    void Update()
+    {
+        if (!timerRunning) return;
+
+        timeRemaining -= Time.deltaTime;
+        if (timeRemaining <= 0f)
         {
-            hudPanel.SetActive(true); 
+            timeRemaining = 0f;
+            timerRunning = false;
+            // خلص الوقت
         }
+
+        if (timerText != null)
+            timerText.text = Mathf.CeilToInt(timeRemaining).ToString();
+    }
+
+    void SetCanvasVisible(GameObject canvasObj, bool visible)
+    {
+        if (canvasObj == null) return;
+        Canvas c = canvasObj.GetComponent<Canvas>();
+        if (c != null) c.enabled = visible;
+        else canvasObj.SetActive(visible);
     }
 }
