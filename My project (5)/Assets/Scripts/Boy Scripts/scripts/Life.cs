@@ -1,6 +1,5 @@
 
-using TMPro;
-using UnityEngine;
+/*using UnityEngine;
 using UnityEngine.UI;
 
 public class Life : MonoBehaviour
@@ -114,3 +113,4 @@ public class Life : MonoBehaviour
         }
     }
 }
+*/
