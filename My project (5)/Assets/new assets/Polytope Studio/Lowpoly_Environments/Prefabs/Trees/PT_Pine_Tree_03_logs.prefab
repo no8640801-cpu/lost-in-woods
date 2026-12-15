@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 1816595484605965455}
   m_Layer: 0
   m_Name: PT_Pine_Tree_03_logs
-  m_TagString: Untagged
+  m_TagString: 'sharp '
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -104,7 +104,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 4651790976113752566, guid: e9a01d2a3de15954eb2cccf4df7f3d5b, type: 3}
 --- !u!114 &1816595484605965455

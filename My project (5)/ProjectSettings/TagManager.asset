@@ -9,7 +9,8 @@ TagManager:
   - yum
   - unsuitable
   - suitable
-  - sutable
+  - bridge
+  - 'sharp '
   layers:
   - Default
   - TransparentFX
