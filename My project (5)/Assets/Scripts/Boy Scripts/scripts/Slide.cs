@@ -10,12 +10,12 @@ public class Slide : MonoBehaviour
     public float speed = 8f;
     public float rotationSpeed = 120f;
     public float jumpForce = 10f;
-    public float gravityModifier;
+    public float gravityModifier = 1f;
     public bool isOnGround = true;
 
     [Header("Slide")]
     public float slideDistance = 2.5f;
-    public bool slideEverywhere = false;
+    public bool slideEverywhere = false; // Keep false so he only slides in mud
 
     private bool isInMud = false;
     private float mudSpeedMultiplier = 1f;
@@ -50,6 +50,7 @@ public class Slide : MonoBehaviour
     public void ExitMud()
     {
         isInMud = false;
+        slideAfterRelease = false;
     }
 
     public void StopSlide()
@@ -65,7 +66,6 @@ public class Slide : MonoBehaviour
         verticalInput = dead ? 0f : Input.GetAxisRaw("Vertical");
         if (dead) StopSlide();
 
-        // المشي يشتغل بس وإنتي ضاغطة
         if (animator != null)
         {
             bool isMoving = Mathf.Abs(horizontalInput) > 0.01f || Mathf.Abs(verticalInput) > 0.01f;
@@ -82,11 +82,9 @@ public class Slide : MonoBehaviour
 
     void FixedUpdate()
     {
-        // اللف
         Quaternion turn = Quaternion.Euler(0f, horizontalInput * rotationSpeed * Time.fixedDeltaTime, 0f);
         rb.MoveRotation(rb.rotation * turn);
 
-        // الحركة والزحلقة
         float moveSpeed = isInMud ? speed * mudSpeedMultiplier : speed;
 
         if (Mathf.Abs(verticalInput) > 0.01f)
@@ -98,6 +96,10 @@ public class Slide : MonoBehaviour
         {
             float deceleration = (moveSpeed * moveSpeed) / (2f * Mathf.Max(0.1f, slideDistance));
             currentVelocity = Mathf.MoveTowards(currentVelocity, 0f, deceleration * Time.fixedDeltaTime);
+            if (Mathf.Approximately(currentVelocity, 0f))
+            {
+                slideAfterRelease = false;
+            }
         }
         else
         {
@@ -106,6 +108,22 @@ public class Slide : MonoBehaviour
 
         Vector3 move = rb.rotation * Vector3.forward * currentVelocity;
         rb.velocity = new Vector3(move.x, rb.velocity.y, move.z);
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Mud"))
+        {
+            EnterMud(0.8f, 1f);
+        }
+    }
+
+    private void OnTriggerExit(Collider other)
+    {
+        if (other.CompareTag("Mud"))
+        {
+            ExitMud();
+        }
     }
 
     private void OnCollisionEnter(Collision collision)
