@@ -11,6 +11,8 @@ TagManager:
   - suitable
   - bridge
   - 'sharp '
+  - rope
+  - wood
   layers:
   - Default
   - TransparentFX
