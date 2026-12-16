@@ -35,4 +35,5 @@ public class LevelWin : MonoBehaviour
         Time.timeScale = 1f;                 // مهم جدا قبل تحميل المشهد
         SceneManager.LoadScene(nextSceneName);
     }
+
 }

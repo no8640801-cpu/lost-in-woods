@@ -133,4 +133,9 @@ public class Life : MonoBehaviour
         else
             Debug.LogError("GameOverManager is not assigned!");
     }
+    public void TakeDamage(float amount)
+    {
+        if (isDead || goalReached) return;
+        ChangeHealth(-amount);
+    }
 }
