@@ -15,6 +15,7 @@ TagManager:
   - wood
   - Mud
   - semi_sharp
+  - BridgeZone
   layers:
   - Default
   - TransparentFX

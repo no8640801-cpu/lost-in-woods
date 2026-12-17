@@ -13,16 +13,22 @@ public class ResourceCollector : MonoBehaviour
     public int requiredRopes = 3;
     public TMP_Text ropesCounterText;
 
+    [Header("Bridge Settings")]
+    public GameObject bridgeObject;
+    public string buildZoneTag = "BridgeZone";
+
+
     private int collectedBlocks = 0;
     private int collectedRopes = 0;
 
     private bool blocksCompleted = false;
     private bool ropesCompleted = false;
     private bool allObjectivesCompleted = false;
+    private bool bridgeBuilt = false;
 
     void Start()
     {
-        
+        bridgeObject.SetActive(false);
         UpdateAllUI();
         CheckObjectives(logMessages: false);
     }
@@ -34,7 +40,36 @@ public class ResourceCollector : MonoBehaviour
         blocksCompleted = false;
         ropesCompleted = false;
         allObjectivesCompleted = false;
+        bridgeBuilt = false;
+        if (bridgeObject != null)
+        {
+            bridgeObject.SetActive(false);
+        }
         UpdateAllUI();
+
+    }
+
+    public bool hasAllResources()
+    {
+        return collectedBlocks >= requiredBlocks && collectedRopes >= requiredRopes;
+    }
+
+    public void BuildBridge()
+    {
+        if (hasAllResources() && !bridgeBuilt)
+        {
+            bridgeObject.SetActive(true);
+            bridgeBuilt = true;
+            Debug.Log("Bridge built successfully!");
+        }
+        else if (bridgeBuilt)
+        {
+            Debug.Log("Bridge has already been built.");
+        }
+        else
+        {
+            Debug.Log("Not enough resources to build the bridge.");
+        }
     }
 
     private void OnTriggerEnter(Collider other)

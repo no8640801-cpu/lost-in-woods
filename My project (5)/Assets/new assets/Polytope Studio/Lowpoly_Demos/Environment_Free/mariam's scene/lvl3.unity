@@ -5832,6 +5832,59 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 165cb9e915d275f449ed7e6b1c6dc8ae, type: 3}
+--- !u!1 &236824092
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 236824093}
+  - component: {fileID: 236824094}
+  m_Layer: 0
+  m_Name: river
+  m_TagString: 'sharp '
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &236824093
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 236824092}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.72680664, y: 6.9804773, z: -3.694687}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1358383236}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &236824094
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 236824092}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.76, y: 1.35, z: 8.45}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &241956802
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19029,6 +19082,59 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cdbec26d58ea6f541b01b57c910fd0e2, type: 3}
+--- !u!1 &833841980
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 833841981}
+  - component: {fileID: 833841982}
+  m_Layer: 0
+  m_Name: river (1)
+  m_TagString: 'sharp '
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &833841981
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 833841980}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.060283113, z: -0, w: 0.9981814}
+  m_LocalPosition: {x: -0.33, y: 6.9804773, z: 4.81}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1358383236}
+  m_LocalEulerAnglesHint: {x: 0, y: 6.912, z: 0}
+--- !u!65 &833841982
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 833841980}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.76, y: 1.35, z: 8.45}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &834325376
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -32885,6 +32991,40 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 460131005}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1358383235
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1358383236}
+  m_Layer: 0
+  m_Name: BadRiver
+  m_TagString: 'sharp '
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1358383236
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1358383235}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 34.656807, y: -4.8204775, z: 72.654686}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 236824093}
+  - {fileID: 1791087882}
+  - {fileID: 833841981}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1358892543
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -41303,6 +41443,59 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1688769639}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1690584076
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1690584078}
+  - component: {fileID: 1690584077}
+  m_Layer: 0
+  m_Name: BridgeBuild
+  m_TagString: BridgeZone
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!65 &1690584077
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1690584076}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.36, y: 0.8, z: 4.26}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &1690584078
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1690584076}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 37.23, y: 3.116, z: 69.23}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1691859647
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -45332,6 +45525,59 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1789342904}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1791087881
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1791087882}
+  - component: {fileID: 1791087883}
+  m_Layer: 0
+  m_Name: river (2)
+  m_TagString: 'sharp '
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1791087882
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1791087881}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.14711936, z: -0, w: 0.98911875}
+  m_LocalPosition: {x: -2.34, y: 6.9804773, z: -11.71}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1358383236}
+  m_LocalEulerAnglesHint: {x: 0, y: 16.92, z: 0}
+--- !u!65 &1791087883
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1791087881}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.76, y: 1.35, z: 8.45}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1793934655
 GameObject:
   m_ObjectHideFlags: 0
@@ -51033,10 +51279,35 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 512141852180229369, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 1185177701212181788, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     - target: {fileID: 1438197649110047386, guid: 43f4fcec8938e824fbad729d381bbff7,
         type: 3}
       propertyPath: m_Name
       value: Raft_SquareSail
+      objectReference: {fileID: 0}
+    - target: {fileID: 1438197649110047386, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 1647185506736410461, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 2035194907676984048, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     - target: {fileID: 2411424654938632208, guid: 43f4fcec8938e824fbad729d381bbff7,
         type: 3}
@@ -51087,6 +51358,61 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3550363229094595199, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 4089563655390729325, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 4296680379227408338, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 5207473824616099639, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 6008260859367145790, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 6450331052308237459, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 6549854103744618284, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 6858224945810659026, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 7295747480739424184, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 8238866267089133149, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 8619568549219440547, guid: 43f4fcec8938e824fbad729d381bbff7,
+        type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -52437,6 +52763,8 @@ MonoBehaviour:
   ropeTag: rope
   requiredRopes: 3
   ropesCounterText: {fileID: 0}
+  bridgeObject: {fileID: 1879444143}
+  buildZoneTag: BridgeZone
 --- !u!114 &2059925522
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -55504,3 +55832,5 @@ SceneRoots:
   - {fileID: 1986152547}
   - {fileID: 605583276}
   - {fileID: 408472923}
+  - {fileID: 1690584078}
+  - {fileID: 1358383236}
