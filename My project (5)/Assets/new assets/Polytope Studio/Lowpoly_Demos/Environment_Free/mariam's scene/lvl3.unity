@@ -43893,10 +43893,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7f7e109373f9f964a8b31f2837d7e0ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  winPanel: {fileID: 0}
-  winText: {fileID: 0}
+  winPanel: {fileID: 1908365390}
+  winText: {fileID: 567310383}
   message: 'You Won! '
-  nextSceneName: lvl3
+  nextSceneName: 
 --- !u!65 &1724356091
 BoxCollider:
   m_ObjectHideFlags: 0
