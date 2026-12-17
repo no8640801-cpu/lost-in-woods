@@ -18,8 +18,8 @@ public class ResourceCollector : MonoBehaviour
     public string buildZoneTag = "BridgeZone";
 
 
-    private int collectedBlocks = 0;
-    private int collectedRopes = 0;
+    [SerializeField] private int collectedBlocks = 0;
+    [SerializeField] private int collectedRopes = 0;
 
     private bool blocksCompleted = false;
     private bool ropesCompleted = false;
