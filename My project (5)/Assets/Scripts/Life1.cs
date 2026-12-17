@@ -6,9 +6,9 @@ public class Life : MonoBehaviour
 {
     [Header("Health Settings")]
     [SerializeField] private float maxHealth = 100f;
-    [SerializeField] private float startingHealth = 30f;
+    [SerializeField] private float startingHealth;
     [SerializeField] private float currentHealth;
-    [SerializeField] private float drainInterval = 3f;
+    [SerializeField] private float drainInterval = 5f;
     [SerializeField] private float drainAmount = 1f;
 
     [Header("Status & Integration")]

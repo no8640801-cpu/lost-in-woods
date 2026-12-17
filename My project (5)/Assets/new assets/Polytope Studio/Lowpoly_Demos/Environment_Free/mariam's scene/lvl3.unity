@@ -53658,9 +53658,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   maxHealth: 100
-  startingHealth: 30
+  startingHealth: 100
   currentHealth: 0
-  drainInterval: 3
+  drainInterval: 5
   drainAmount: 1
   isDead: 0
   goalReached: 0
