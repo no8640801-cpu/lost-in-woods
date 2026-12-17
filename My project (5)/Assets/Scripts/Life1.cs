@@ -6,9 +6,9 @@ public class Life : MonoBehaviour
 {
     [Header("Health Settings")]
     [SerializeField] private float maxHealth = 100f;
-    [SerializeField] private float startingHealth;
+    [SerializeField] private float startingHealth = 30f;
     [SerializeField] private float currentHealth;
-    [SerializeField] private float drainInterval = 5f;
+    [SerializeField] private float drainInterval = 3f;
     [SerializeField] private float drainAmount = 1f;
 
     [Header("Status & Integration")]
@@ -42,7 +42,11 @@ public class Life : MonoBehaviour
 
     void Update()
     {
-        if (isDead || goalReached)
+        if (isDead)
+            return;
+
+        // ثابت على 100: ما ينزلش تلقائي
+        if (currentHealth >= maxHealth)
             return;
 
         drainTimer += Time.deltaTime;
@@ -65,7 +69,7 @@ public class Life : MonoBehaviour
 
     void HandleMushroomHit(GameObject hitObject)
     {
-        if (isDead || goalReached)
+        if (isDead)
             return;
 
         if (hitObject.CompareTag("ew"))
@@ -92,12 +96,20 @@ public class Life : MonoBehaviour
         {
             HandleDeath();
         }
-        else if (currentHealth >= maxHealth && !goalReached)
+        else if (currentHealth >= maxHealth)
         {
-            goalReached = true;
-            drainTimer = 0f;
-            OnGoalReached?.Invoke();
-            Debug.Log("Reached 100 Health! Timer stopped.");
+            if (!goalReached)
+            {
+                goalReached = true;
+                drainTimer = 0f;
+                OnGoalReached?.Invoke();
+                Debug.Log("Reached 100 Health! Timer stopped.");
+            }
+        }
+        else
+        {
+            // نزل عن 100: يرجع الـ drain ويتشيك الفوز من جديد
+            goalReached = false;
         }
     }
 
@@ -133,9 +145,10 @@ public class Life : MonoBehaviour
         else
             Debug.LogError("GameOverManager is not assigned!");
     }
+
     public void TakeDamage(float amount)
     {
-        if (isDead || goalReached) return;
+        if (isDead) return;
         ChangeHealth(-amount);
     }
 }
